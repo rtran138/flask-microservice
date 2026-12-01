@@ -1,1 +1,11 @@
-entrypoint = "src.main:app"
+[project]
+name= "url-shortener"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]",
+    "sqlalchemy"
+]
+
+[tool.fastapi]
+entrypoint = "src.app.main:app"

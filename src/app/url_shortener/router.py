@@ -1,8 +1,9 @@
 from fastapi import APIRouter
+import 
 
 router = APIRouter()
 
-@router.post("/")
+@router.post("/urls")
 def create_short_url():
     return {"message": "create a short url"}
 
