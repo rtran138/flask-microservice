@@ -1,10 +1,14 @@
 from fastapi import APIRouter
-import 
-
+from src.app.url_shortener.utils import base62_encode, hash_url
+from src.app.url_shortener.schemas import ShortenRequest
 router = APIRouter()
 
-@router.post("/urls")
-def create_short_url():
+@router.post("/")
+def create_short_url(payload: ShortenRequest):
+    print(payload.url)
+
+    hashed_url = hash_url(payload.url)
+
     return {"message": "create a short url"}
 
 @router.get("/{code}")
