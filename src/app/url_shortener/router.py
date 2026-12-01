@@ -14,10 +14,3 @@ def code():
 def get_stats():
     return {"message": "some type of stats here"}
 
-@router.get("healthz")
-def get_healthz():
-    return {"message": "check if the process is up"}
-
-@router.get("/readyz")
-def get_readyz():
-    return {"message"}
